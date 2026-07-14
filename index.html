@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="p-8 bg-blue-800 min-h-screen">
+
+        <button id="insert"
+            class="bg-yellow-500 text-black font-bold p-4 w-full hover:bg-green-500 cursor-pointer hover:shadow-2xl">Insert
+            Box</button>
+
+        <button id="remove"
+            class="bg-red-500 text-black font-bold p-4 w-full hover:bg-green-500 cursor-pointer hover:shadow-2xl my-2">Remove
+            Box</button>
+         <button id="color"
+            class="bg-emerald-500 text-black font-bold p-4 w-full hover:bg-orange-500 cursor-pointer hover:shadow-2xl ">Change Color</button>
+
+        <div id="grid" class="h-full my-6 grid gap-4 grid-cols-6 grid-rows-6">
+
+        </div>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
